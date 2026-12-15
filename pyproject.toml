@@ -10,4 +10,5 @@ dependencies = [
     "matplotlib>=3.8",
     "networkx>=3.6.1",
     "pydot>=3.0",
+    "python-louvain>=0.16",
 ]
