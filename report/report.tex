@@ -1,0 +1,90 @@
+% Compiled by build.py (lualatex). Edit the title page below; the body is generated.
+\documentclass[11pt,a4paper,oneside]{report}
+
+\usepackage[margin=2.3cm]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{fontspec}
+\usepackage{unicode-math}
+
+% Latin Modern lacks glyphs such as ∧ ∨ ⇒ ⊥ in text; borrow them from DejaVu.
+\directlua{luaotfload.add_fallback("textfallback", {"DejaVu Sans:mode=harf;"})}
+\setmainfont{Latin Modern Roman}[RawFeature={fallback=textfallback}]
+\setsansfont{Latin Modern Sans}[RawFeature={fallback=textfallback}]
+\setmonofont{DejaVu Sans Mono}[Scale=0.85]
+\setmathfont{Latin Modern Math}
+\setmathfont{DejaVu Math TeX Gyre}[range={"2713}] % \checkmark in the GALACTIC tables
+
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{etoolbox}
+\usepackage{longtable,booktabs,array,calc}
+\usepackage{listings}
+\usepackage{fancyhdr}
+\usepackage{parskip}
+\usepackage[hidelinks]{hyperref}
+\usepackage{bookmark}
+
+\definecolor{codebg}{HTML}{F4F6F8}
+\definecolor{coderule}{HTML}{8DA2B8}
+\definecolor{outputrule}{HTML}{C9CED4}
+\definecolor{keyword}{HTML}{1F4E9C}
+\definecolor{comment}{HTML}{6A737D}
+\definecolor{string}{HTML}{A3420F}
+
+% --- Notebook cells --------------------------------------------------------
+\lstdefinestyle{cellbase}{
+  basicstyle=\ttfamily\small,
+  columns=fullflexible, keepspaces=true,
+  breaklines=true, breakatwhitespace=false,
+  postbreak=\mbox{\textcolor{comment}{$\hookrightarrow$}\space},
+  showstringspaces=false, upquote=false,
+  aboveskip=0.6\baselineskip, belowskip=0.6\baselineskip,
+  xleftmargin=6pt, framexleftmargin=6pt,
+  escapeinside={(*@}{@*)}, % build.py wraps non-ASCII text in these
+}
+% Notebook tables (GALACTIC binary contexts) can be wide.
+\AtBeginEnvironment{longtable}{\small}
+\lstnewenvironment{codecell}{\lstset{style=cellbase,
+  language=Python, backgroundcolor=\color{codebg},
+  frame=l, framerule=2pt, rulecolor=\color{coderule},
+  keywordstyle=\color{keyword}\bfseries,
+  commentstyle=\color{comment}\itshape,
+  stringstyle=\color{string}}}{}
+\lstnewenvironment{outputcell}{\lstset{style=cellbase,
+  frame=l, framerule=0.6pt, rulecolor=\color{outputrule}}}{}
+
+% --- Macros the pandoc body expects ----------------------------------------
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\providecommand{\real}[1]{#1}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% shrink to the line width and 60% of the page height
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{0.6\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}\fi}
+\makeatother
+\setlength{\LTleft}{0pt}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setcounter{secnumdepth}{-1} % the notebooks number their own PWs and exercises
+
+% --- Title page: fill these in ---------------------------------------------
+\title{Data Visualization --- Practical Work Report\\[0.5em]
+  \large PW1--PW3: Network graphs, shortest paths and communities,\\
+  semantic clustering with GALACTIC}
+\author{Tran Ngoc Thanh Binh \\ \href{mailto:binhtnt.2540037@usth.edu.vn}{\texttt{binhtnt.2540037@usth.edu.vn}} \\ USTH}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\input{build/body.tex}
+\end{document}

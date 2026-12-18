@@ -1,0 +1,50 @@
+Person1:
+  sequence: {8: Wakeup, 9: Breakfast, 10: Work, 12: Coffee, 13: Lunch, 20: Sports, 22: Dinner, 23: Read}
+Person2:
+  sequence: {10: Wakeup, 11: Breakfast, 14: Lunch, 20: Sports, 21: Read, 22: Dinner}
+Person3:
+  sequence: {8: Wakeup, 9: Work, 10: Coffee, 11: Breakfast, 13: Lunch, 14: Sports, 21: Dinner}
+Person4:
+  sequence: {11: Wakeup, 12: Breakfast, 14: Lunch, 20: Dinner}
+Person5:
+  sequence: {24: Sleep, 8: Wakeup, 9: Breakfast, 10: Work, 11: Coffee, 13: Lunch, 14: Coffee, 15: Work, 20: Other, 21: Dinner, 22: Rest}
+Person6:
+  sequence: {7: Wakeup, 8: Breakfast, 9: Work, 13: Lunch, 20: Dinner, 22: Sleep}
+Person7:
+  sequence: {8: Wakeup, 9: Breakfast, 14: Lunch, 18: Sports, 21: Dinner, 23: Sleep}
+Person8:
+  sequence: {24: Sleep, 8: Wakeup, 9: Breakfast, 10: Work, 12: Coffee, 13: Lunch, 14: Coffee, 15: Work, 17: Coffee, 18: Work, 20: Read, 21: Dinner, 23: Read}
+Person9:
+  sequence: {8: Other, 9: Breakfast, 10: Coffee, 11: Work, 13: Lunch, 14: Coffee, 15: Work, 17: Coffee, 18: Work, 19: Sports, 21: Dinner, 22: Sleep}
+Person10:
+  sequence: {5: Sleep, 9: Wakeup, 10: Work, 11: Coffee, 12: Work, 13: Lunch, 14: Coffee, 15: Work, 17: Coffee, 18: Work, 20: Rest, 21: Dinner, 22: Other}
+Person11:
+  sequence: {5: Sleep, 12: Rest, 13: Breakfast, 15: Coffee, 16: Other, 20: Dinner, 22: Other}
+Person12:
+  sequence: {24: Sleep, 7: Wakeup, 8: Breakfast, 9: Work, 11: Coffee, 12: Work, 13: Lunch, 15: Work, 17: Coffee, 18: Work, 19: Sports, 21: Dinner}
+Person13:
+  sequence: {24: Sleep, 10: Wakeup, 11: Breakfast, 12: Coffee, 13: Sleep, 14: Lunch, 16: Coffee, 20: Dinner}
+Person14:
+  sequence: {5: Sleep, 9: Wakeup, 10: Breakfast, 11: Work, 14: Lunch, 15: Work, 20: Sports, 22: Dinner, 23: Other}
+Person15:
+  sequence: {5: Sleep, 13: Wakeup, 14: Lunch, 15: Other, 16: Sports, 18: Nap, 19: Other, 20: Dinner, 21: Other}
+Person16:
+  sequence: {7: Wakeup, 8: Sports, 9: Breakfast, 10: Work, 14: Lunch, 15: Work, 20: Dinner, 23: Sleep}
+Person17:
+  sequence: {5: Sleep, 9: Wakeup, 10: Breakfast, 11: Work, 13: Lunch, 14: Sports, 20: Dinner}
+Person18:
+  sequence: {8: Wakeup, 9: Work, 10: Breakfast, 11: Coffee, 13: Lunch, 17: Rest, 19: Other, 20: Dinner, 21: Sports, 22: Read, 23: Rest}
+Person19:
+  sequence: {8: Wakeup, 9: Breakfast, 10: Work, 14: Lunch, 15: Work, 19: Other, 21: Dinner, 22: Work}
+Person20:
+  sequence: {5: Sleep, 10: Wakeup, 11: Breakfast, 12: Other, 14: Lunch, 15: Rest, 20: Other, 21: Dinner, 22: Rest}
+Person21:
+  sequence: {24: Sleep, 8: Wakeup, 9: Breakfast, 10: Work, 13: Lunch, 14: Nap, 20: Dinner}
+Person22:
+  sequence: {24: Sleep, 9: Wakeup, 10: Breakfast, 13: Lunch, 14: Nap, 15: Work, 18: Sports, 20: Dinner}
+Person23:
+  sequence: {24: Sleep, 5: Sleep, 8: Wakeup, 9: Breakfast, 10: Work, 13: Lunch, 14: Coffee, 15: Nap, 16: Work, 18: Coffee, 19: Work, 21: Sports, 23: Dinner}
+Person24:
+  sequence: {7: Wakeup, 8: Breakfast, 9: Work, 13: Lunch, 18: Sports, 19: Sports, 21: Dinner, 23: Sleep}
+Person25:
+  sequence: {24: Sleep, 9: Wakeup, 10: Breakfast, 13: Lunch, 15: Nap, 20: Dinner, 23: Sleep}
